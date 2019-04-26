@@ -17,47 +17,47 @@ Een date die nog dezelfde levenservaringen wil opdoen
 
 3.	Define user search
 
-Man zoekt vrouw
-Vrouw zoekt man
-Vrouw zoekt vrouw
-Man zoekt man
-Stellen zoeken stellen
-Single zoekt stellen
-Stellen zoeken single
-Weduwnaar zoekt date
-Bepaalde activiteit liefhebber zoekt medeliefhebber
+* Man zoekt vrouw
+* Vrouw zoekt man
+* Vrouw zoekt vrouw
+* Man zoekt man
+* Stellen zoeken stellen
+* Single zoekt stellen
+* Stellen zoeken single
+* Weduwnaar zoekt date
+* Bepaalde activiteit liefhebber zoekt medeliefhebber
 
 
 4.	Define user actions
-Acount aanmaken
-Rondkijken zonder acount
-Gevonden worden
-Zelf zoeken
-Op activiteit zoeken
-Op dromen zoeken
-Je profiel invullen met een bucketlist
-Chatten
-Plannen
-Berichten sturen
-Liken
-Delen
-Premium worden 
-Zien hoe vaak je profiel wordt bekeken
-Zien door wie je profiel wordt bekenen( premium) 
-Zien door wie je geliked wordt (premium)
-Een match worden
+* Acount aanmaken
+* Rondkijken zonder acount
+* Gevonden worden
+* Zelf zoeken
+* Op activiteit zoeken
+* Op dromen zoeken
+* Je profiel invullen met een bucketlist
+* Chatten
+* Plannen
+* Berichten sturen
+* Liken
+* Delen
+* Premium worden 
+* Zien hoe vaak je profiel wordt bekeken
+* Zien door wie je profiel wordt bekenen( premium) 
+* Zien door wie je geliked wordt (premium)
+* Een match worden
 
 
 5.	Define playful user interactions
-Liken
-Delen
-Hartje geven
-Uitnodigen
-Matchen
-Profiel bekijken
-Chatten
-Berichten sturen
-Activiteiten uitzoeken
+* Liken
+* Delen
+* Hartje geven
+* Uitnodigen
+* Matchen
+* Profiel bekijken
+* Chatten
+* Berichten sturen
+* Activiteiten uitzoeken
 
 6.	Create user journeys for users who are
 
