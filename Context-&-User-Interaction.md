@@ -65,4 +65,3 @@ Activiteiten uitzoeken
 ![](https://oege.ie.hva.nl/~versevh/afbeeldingen/Looking%20on%20specific%20moments.png)
 
 Moodboard
-![moodboard](https://oege.ie.hva.nl/~versevh/afbeeldingen/moodboard.bucketlist.png)
