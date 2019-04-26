@@ -64,5 +64,4 @@ Activiteiten uitzoeken
 ![](https://www.dropbox.com/s/vrqt7sk1hms272y/Looking%20anywhere.png?dl=0)![](https://www.dropbox.com/s/2jclpy9wfzwxv6f/Looking%20on%20specific%20moments.png?dl=0)
 
 Moodboard
-![](https://previews.dropbox.com/p/thumb/AAZucxJDT5KXquK_9KN1TXJFS2cuEbISajb4l584z4t8zGI6K1IMj1OZqLVH1LST37LJZbueRe-C2Ks63Mj2zKFNh5YbtIoWJd01NCqdkjK-AV-vjARGB627pCIfK5LqLmLv3j1jxc-YQk2hLG6kWZb1vYEcB0mdZAqFH4z8iFUWsXJ0UB2oSzQSX5ZBv-Bmd0KkQXIgyU7l3Y0wWKlCqAM_HEx41UY4iWrpTqk7ACliGf2rN3bTW4JHBnTbXpMXgxDXzRJJ9Y3VREUnmWKEqXP6o0sZ9zptWazMJC5KyfLDE1vqf2GvsbO12FURWROGZ5rLx2xGylR-OQvdwGlV-4X8R8cVlZYHqaWb5pL3KNdFhVNQg2XrQVEmRiJ1Q2BRyNL452PTN-6tM6KHK_4KRewj/p.png?size_mode=5)
-
+![Moodboard](https://www.dropbox.com/s/n6e3virz068sed1/moodboard.bucketlist.png?dl=0)
