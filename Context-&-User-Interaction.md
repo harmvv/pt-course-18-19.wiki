@@ -12,10 +12,10 @@
 
 ## Define user intentions
 
-Een date vinden die van avontuur houdt
-Een date vinden die van reizen houdt 
-Een date vinden die nog de zelfde dromen heeft als
-Een date die nog dezelfde levenservaringen wil opdoen 
+* Een date vinden die van avontuur houdt
+* Een date vinden die van reizen houdt 
+* Een date vinden die nog de zelfde dromen heeft als
+* Een date die nog dezelfde levenservaringen wil opdoen 
 
 ## Define user search
 
