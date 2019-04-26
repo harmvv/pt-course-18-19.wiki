@@ -65,4 +65,3 @@ Activiteiten uitzoeken
 ![](https://oege.ie.hva.nl/~versevh/afbeeldingen/Looking%20on%20specific%20moments.png)
 
 Moodboard
-<img src="https://www.dropbox.com/s/n6e3virz068sed1/moodboard.bucketlist.png?dl=0">
