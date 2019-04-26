@@ -61,7 +61,8 @@ Activiteiten uitzoeken
 
 6.	Create user journeys for users who are
 
-![](https://www.dropbox.com/s/vrqt7sk1hms272y/Looking%20anywhere.png?dl=0)![](https://www.dropbox.com/s/2jclpy9wfzwxv6f/Looking%20on%20specific%20moments.png?dl=0)
+![](https://oege.ie.hva.nl/~versevh/afbeeldingen/Looking%20anywhere.png)
+![](https://oege.ie.hva.nl/~versevh/afbeeldingen/Looking%20on%20specific%20moments.png)
 
 Moodboard
-![Moodboard](https://www.dropbox.com/s/n6e3virz068sed1/moodboard.bucketlist.png?dl=0)
+![](https://oege.ie.hva.nl/~versevh/afbeeldingen/moodboard.bucketlist.png)
