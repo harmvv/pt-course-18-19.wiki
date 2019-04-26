@@ -1,4 +1,6 @@
-1.	Perform a competitor analysis
+# Context & User Interaction
+
+## Perform a competitor analysis
 
 
 1.	https://www.relatieplanet.nl/
@@ -8,14 +10,14 @@
 5.	https://tinder.com/?lang=nl
 6.	https://www.misstravel.com/
 
-2.	Define user intentions
+## Define user intentions
 
 Een date vinden die van avontuur houdt
 Een date vinden die van reizen houdt 
 Een date vinden die nog de zelfde dromen heeft als
 Een date die nog dezelfde levenservaringen wil opdoen 
 
-3.	Define user search
+## Define user search
 
 * Man zoekt vrouw
 * Vrouw zoekt man
@@ -28,7 +30,8 @@ Een date die nog dezelfde levenservaringen wil opdoen
 * Bepaalde activiteit liefhebber zoekt medeliefhebber
 
 
-4.	Define user actions
+## Define user actions
+
 * Acount aanmaken
 * Rondkijken zonder acount
 * Gevonden worden
@@ -48,7 +51,8 @@ Een date die nog dezelfde levenservaringen wil opdoen
 * Een match worden
 
 
-5.	Define playful user interactions
+## Define playful user interactions
+
 * Liken
 * Delen
 * Hartje geven
@@ -59,9 +63,9 @@ Een date die nog dezelfde levenservaringen wil opdoen
 * Berichten sturen
 * Activiteiten uitzoeken
 
-6.	Create user journeys for users who are
+## Create user journeys for users who are
 
 ![](https://oege.ie.hva.nl/~versevh/afbeeldingen/Looking%20anywhere.png)
 ![](https://oege.ie.hva.nl/~versevh/afbeeldingen/Looking%20on%20specific%20moments.png)
 
-Moodboard
+## Moodboard
